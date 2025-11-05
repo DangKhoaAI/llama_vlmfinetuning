@@ -1,0 +1,9 @@
+unsloth
+torch
+transformers
+datasets
+trl
+bitsandbytes
+accelerate
+peft
+Pillow
